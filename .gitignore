@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# 输出与缓存
+outputs/
+temp/
+models/
+*.mp3
+*.wav
+
+# 模型缓存
+.cache/
+
+# IDE
+.vscode/
+.idea/
